@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Dr. A. Sharma",
+    "designation": "HOD, AI&ML",
+    "expertise": "ML, Data Mining",
+    "subjects": [
+      "ML",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Prof. B. Rao",
+    "designation": "Professor",
+    "expertise": "Deep Learning",
+    "subjects": [
+      "DL",
+      "CV"
+    ]
+  }
+]

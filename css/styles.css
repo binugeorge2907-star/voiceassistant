@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background:#0b1220; color:#e6ecff; }
+.info-bar { display:flex; justify-content:space-between; align-items:center; padding:12px 16px; background:#121a2e; border-bottom:1px solid #1d2a4a; position:sticky; top:0; z-index:2; }
+.title { font-weight:700; letter-spacing:0.4px; }
+.clock { opacity:0.9; }
+.layout { display:grid; grid-template-columns: 220px 1fr 360px; gap:8px; padding:12px; min-height:calc(100vh - 64px); }
+.left, .right { background:#0f1730; border:1px solid #1d2a4a; border-radius:12px; padding:10px; }
+.center { background:#0f1730; border:1px solid #1d2a4a; border-radius:12px; padding:16px; overflow:auto; }
+.navbtn { width:100%; margin:6px 0; padding:10px; background:#162243; color:#e6ecff; border:1px solid #223163; border-radius:10px; cursor:pointer; }
+.navbtn:hover { background:#1b2a56; }
+.mic-toggle, .lang { display:block; margin-top:12px; font-size:14px; }
+.chat-panel { display:flex; flex-direction:column; }
+.chat-log { flex:1; overflow:auto; padding:8px; display:flex; flex-direction:column; gap:8px; }
+.msg { padding:10px 12px; border-radius:10px; max-width:85%; }
+.msg.user { align-self:flex-end; background:#1f2b55; }
+.msg.bot { align-self:flex-start; background:#17254a; }
+.chat-input { display:flex; gap:8px; padding:8px; border-top:1px solid #1d2a4a; }
+.chat-input input { flex:1; padding:10px; border-radius:8px; border:1px solid #223163; background:#0d142a; color:#e6ecff; }
+.chat-input button { padding:10px 14px; border-radius:8px; border:1px solid #223163; background:#162243; color:#e6ecff; cursor:pointer; }
+.foot { text-align:center; padding:10px; opacity:0.7; }
+.card { background:#0d142a; border:1px solid #223163; border-radius:10px; padding:12px; margin-bottom:10px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap:10px; }
+.row { display:flex; gap:10px; align-items:center; }
+.badge { display:inline-block; padding:2px 8px; border-radius:999px; background:#1f2b55; font-size:12px; }
+.stars { font-size:20px; cursor:pointer; }
+textarea { width:100%; min-height:120px; padding:10px; border-radius:8px; border:1px solid #223163; background:#0d142a; color:#e6ecff; }
+label { display:flex; flex-direction:column; gap:6px; }
+select, input[type="number"], input[type="text"] { padding:8px; border-radius:8px; border:1px solid #223163; background:#0d142a; color:#e6ecff; }
